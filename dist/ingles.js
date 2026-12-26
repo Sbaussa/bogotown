@@ -48,6 +48,8 @@ export default {
  "Más fluidez, con menos detalle en la imagen y los reflejos.":"Smoother play, with less detail in the image and reflections.",
  "Un punto medio entre fluidez e imagen.":"A middle ground between smoothness and image quality.",
  "La mejor imagen. Pide un equipo potente.":"The best image. Needs a powerful device.",
+ "Creado por Julián Núñez":"Created by Julián Núñez",
+ "Contribuye en GitHub":"Contribute on GitHub",
  "Batería":"Battery",
  "Automático":"Automatic",
  "Ahorrar":"Save",
